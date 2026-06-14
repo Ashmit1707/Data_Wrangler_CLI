@@ -1,0 +1,14 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE configurations
+.vscode/
+.idea/
+
+# Local CSV datasets & reports
+titanic.csv
+titanic_clean.csv
+titanic_report.md
